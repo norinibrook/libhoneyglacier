@@ -17,39 +17,14 @@ void xor_checksum() {
     (void)checksum;
 }
 
-void is_prime() {
-    int n = 97;
-    bool prime = (n > 1);
-    for (int d = 2; d * d <= n; ++d) {
-        if (n % d == 0) { prime = false; break; }
-    }
-    (void)prime;
-}
-
-void sort_small() {
-    int values[4] = {9, 3, 7, 1};
-    for (int i = 0; i < 4; ++i) {
-        for (int j = i + 1; j < 4; ++j) {
-            if (values[j] < values[i]) {
-                int t = values[i];
-                values[i] = values[j];
-                values[j] = t;
-            }
-        }
-    }
-    (void)values[0];
-}
-
 extern "C" int quiet_spruce();
-extern "C" void still_crescent();
-extern "C" void cobalt_beacon();
+extern "C" void still_thicket();
+extern "C" void lucid_quartz();
 
 int main() {
     char_frequency();
     xor_checksum();
-    is_prime();
-    sort_small();
-    still_crescent();
-    cobalt_beacon();
+    still_thicket();
+    lucid_quartz();
     return quiet_spruce();
 }
